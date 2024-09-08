@@ -35,7 +35,7 @@ building_left.jpg
 
    - Run the following piece of code in order to verify that the newly created project is using the correct Python interpreter:
 
-```bash
+```python
 import os
 import numpy as np
 import cv2
